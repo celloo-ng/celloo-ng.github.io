@@ -1,0 +1,40 @@
+h1{
+   font-family: Helvetica;
+    font-size: 100px;
+    font-weight: bold;
+    color: khaki;
+    text-align: center;
+    background-image: url('../images/color.webp');
+    }
+
+h2{
+        font-family: helvetica;
+        font-size: 32px;
+        font-weight: bold;
+        color: white
+    }
+    #brush{
+        background-color: mediumspringgreen;
+    }
+    #frame{
+        background-color: lightcoral
+    }
+    #paint{
+        background-color: skyblue
+    }
+
+li{font-family: helvetica;
+        font-size: 24px;
+       color-scheme: black;
+       font-weight: bold;
+      position: relative;
+      top : 20px;
+   
+}
+    p{
+        font-family: helvetica;
+        font-size: 20px;
+       color-scheme: black;
+        position: relative;
+      top : 10px;
+}
